@@ -1,0 +1,14 @@
+.error-field {
+    border: 1px solid #ff0000 !important;
+}
+
+.error-label {
+    color: #ff0000 !important;
+}
+
+.error {
+    color: #ff0000;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+}

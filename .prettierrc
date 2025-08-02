@@ -1,0 +1,17 @@
+{
+    "plugins": [
+        "@prettier/plugin-php"
+    ],
+    "tabWidth": 4,
+    "printWidth": 120,
+    "phpVersion": "8.4",
+    "overrides": [
+        {
+            "files": "*.blade.php",
+            "options": {
+                "parser": "php",
+                "tabWidth": 4
+            }
+        }
+    ]
+}

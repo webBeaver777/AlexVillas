@@ -1,0 +1,1115 @@
+@charset "utf-8"
+@import "bourbon"
+@import 'reset.sass'
+
+*
+	-webkit-box-sizing: border-box
+	-moz-box-sizing: border-box
+	box-sizing: border-box
+
+html
+	&.fixed
+		overflow-y: hidden
+
+body
+	font-size: 18px !important
+	min-width: 320px
+	position: relative
+	padding-right: 0px !important
+	line-height: 25.2px !important
+	overflow: hidden
+	font-family: "Manrope"
+	font-weight: 400
+	color: #475467
+	margin: 0
+	background-color: #fff
+	transition: all 0.4s
+	text-rendering: optimizeLegibility
+	-webkit-font-smoothing: antialiased
+	-moz-osx-font-smoothing: grayscale
+
+.hidden
+	display: none
+
+body
+	a
+		color: #434343
+		text-decoration: none
+		transition: all 0.4s
+		text-decoration: none
+		&:hover, &:focus
+			color: #FDB525
+			outline: none
+	\:focus
+		outline: none
+	&.active_bg
+		&:before
+			content: ''
+			position: absolute
+			top: 0
+			left: 0
+			z-index: 4
+			width: 100%
+			height: 100%
+			background-color: rgba(35, 35, 35, .9)
+	
+img
+	vertical-align: middle
+	border: 0
+
+b
+	font-weight: 700
+
+p
+	margin-bottom: 25px
+	
+strong
+	font-weight: 700
+
+.loader
+	background-color: #000
+	bottom: 0
+	height: 100%
+	left: 0
+	position: fixed
+	right: 0
+	top: 0
+	width: 100%
+	z-index: 5555
+	overflow: hidden
+	pointer-events: none
+	.loader_inner
+		position: absolute
+		top: 50%
+		left: 50%
+		pointer-events: none
+		transform: translate(-50%, -50%)
+		color: #fff
+		opacity: 1
+		font-size: 30px
+		font-weight: 600
+		font-family: arial
+		text-wrap: nowrap
+
+.container
+	padding-right: 15px
+	padding-left: 15px
+	margin-right: auto
+	margin-left: auto
+	width: 100%
+
+
+@media (min-width: 768px)
+	.container
+		// width: 750px
+
+@media (min-width: 992px)
+	.container
+		// width: 970px
+		padding-right: 30px
+		padding-left: 30px
+
+@media (min-width: 1200px)
+	.container
+		// width: 1187px
+
+@media (min-width: 1440px)
+	.container
+		width: 1440px
+
+@media only screen and (max-width: 991px) and (min-width: 768px)
+	.hidden-sm
+		display: none !important
+
+@media only screen and (max-width: 767px)
+	.hidden-xs
+		display: none !important
+
+
+.click_disable
+	pointer-events: none
+
+.center_wrap
+	text-align: center
+
+.btn_wrap_right
+	text-align: right
+
+.btn_style
+	padding: 14px 28px
+	color: #212121
+	text-align: center
+	display: inline-block
+	font-size: 16px
+	line-height: 22px
+	font-weight: 600
+	font-family: Manrope
+	transition: all 0.4s
+	cursor: pointer
+	position: relative
+	border-radius: 25px
+	background-color: #FDB525
+	&:hover
+		color: #212121
+		background-color: #FFD84D
+	&:focus, &:active
+		color: #212121
+		background-color: #DEA024
+
+
+::-webkit-scrollbar
+	width: 8px
+	background: transparent
+
+::-webkit-scrollbar-track
+	border-radius: 8px
+
+::-webkit-scrollbar-thumb
+	background: #FDB525
+
+header
+	position: relative
+	left: 0
+	top: 0
+	width: 100%
+	transition: all 1.4s
+	z-index: 20
+	padding: 18px 0 16px
+	background-color: #fff
+	border-bottom: 1px solid rgba(0, 0, 0, 0.10)
+	backdrop-filter: blur(4.150000095367432px)
+	.header__wrap
+		display: flex
+		align-items: center
+		justify-content: space-between
+		.logo_wrap
+			position: relative
+			z-index: 1
+			flex-shrink: 0
+			display: flex
+			align-items: center
+			justify-content: center
+			img
+				height: 49px
+				margin-right: 11px
+				flex-shrink: 0
+		.header_btns
+			gap: 8px
+			display: flex
+			align-items: center
+		.header_contact
+			color: #434343
+			height: 50px
+			font-size: 16px
+			font-weight: 600
+			line-height: 20px
+			letter-spacing: -0.16px
+			border-radius: 25px
+			padding: 13px 20px 14px 16px
+			border: 1px solid rgba(8, 8, 8, 0.10)
+			img
+				position: relative
+				top: -2px
+			&:hover
+				background-color: #FDB525
+				border-color: #FDB525
+		.languages
+			flex-shrink: 0
+			position: relative
+			.lang_active
+				width: 48px
+				height: 48px
+				display: flex
+				align-items: center
+				justify-content: center
+				border-radius: 50%
+				border: 1px solid rgba(16, 16, 16, 0.10)
+			.language-chooser
+				position: absolute
+				min-width: 115px
+				top: 100%
+				display: none
+				margin-top: 5px
+				right: 0
+				padding: 12px
+				border-radius: 8px
+				border: 1px solid rgba(16, 16, 16, 0.10)
+				background-color: #fff
+				&:before
+					content: ''
+					position: absolute
+					height: 5px
+					width: 100%
+					top: -5px
+					left: 0
+				li
+					margin-bottom: 10px
+					display: block
+					line-height: 18px
+					&:last-child
+						margin-bottom: 0
+					a
+						color: #434343
+						position: relative
+						display: inline-block
+						cursor: pointer
+						font-size: 14px
+						font-weight: 400
+						line-height: 18px
+					&:hover, &.active
+						a
+							color: #DEA024
+			&:hover
+				.language-chooser
+					display: block
+	&.transparent
+		position: absolute
+		background: rgba(156, 156, 156, 0.10)
+		backdrop-filter: blur(4.150000095367432px)
+		border-bottom: 1px solid rgba(255, 255, 255, 0.10)
+		.header__wrap
+			.logo_wrap
+				img
+					filter: brightness(100)
+			.head_menu
+				>ul
+					>li
+						>a
+							color: #F0F0F0
+							&:after
+								background-color: #F0F0F0
+			.languages
+				.lang_active
+					border-color: rgba(255, 255, 255, 0.10)
+			.header_contact
+				border-color: rgba(255, 255, 255, 0.10)
+				color: #fff
+				img
+					filter: brightness(100)
+			.btn_style
+				color: #FDB525
+				background-color: transparent
+				border: 1px solid #FDB525
+				&:hover
+					color: #212121
+					background-color: #FDB525
+				&:focus, &:active
+					color: #212121
+					background-color: #DEA024
+
+body
+	&.down
+		header
+			position: fixed
+			top: 0
+			left: 0
+			width: 100%
+			background-color: #fff
+			&.transparent
+				background-color: #212121
+	&.complexx_page
+		header
+			position: absolute
+
+
+
+.mega_menu
+	position: absolute
+	display: none
+	top: calc(100% + 1px)
+	width: 100%
+	left: 0
+	z-index: 30
+	background-color: #fff
+	.back_to_menu
+		font-size: 16px
+		color: #161616
+		margin-bottom: 40px
+		font-weight: 600
+		line-height: 22px
+		display: inline-block
+		svg
+			position: relative
+			top: 2px
+			margin-right: 5px
+	.mega_menu_title
+		color: #636363
+		font-size: 16px
+		line-height: 22px
+		margin-bottom: 18px
+	.first_mega_menu
+		padding: 32px 0 40px
+		.first_mega_menu_content
+			display: flex
+			gap: 40px
+			.developments_wrap
+				width: 60%
+				.developments_items
+					display: flex
+					gap: 24px
+					.item
+						width: 100%
+						.image_wrap
+							position: relative
+							margin-bottom: 12px
+							overflow: hidden
+							border-radius: 8px
+							.status
+								position: absolute
+								top: 8px
+								left: 8px
+								font-weight: 500
+								padding: 4px 8px
+								line-height: 19px
+								font-size: 14px
+								color: #212121
+								border-radius: 5px
+								border: 1px solid rgba(248, 248, 248, 0.15)
+								background: linear-gradient(102deg, #FDB525 0.98%, #EFC879 108.84%)
+								&.out
+									border: 1px solid rgba(248, 248, 248, 0.15)
+									background: #292929
+									color: #FDB525
+							img
+								width: 100%
+								border-radius: 8px
+								transition: all 1s
+						&:hover
+							.image_wrap
+								img
+									transform: scale(1.1)
+							.title
+								text-decoration: underline	
+						.title
+							color: #111
+							font-size: 16px
+							font-weight: 600
+							margin-bottom: 8px
+							line-height: 22px
+						.text
+							color: rgba(0, 0, 0, 0.50)
+							font-size: 14px
+							line-height: 19px
+			.properties_wrap
+				width: 40%
+				.properties_item
+					width: 100%
+					border-radius: 9px
+					background-size: cover
+					background-position: center
+					padding: 20px
+					display: flex
+					height: 186px
+					z-index: 1
+					overflow: hidden
+					justify-content: space-between
+					flex-direction: column
+					position: relative
+					&:before
+						content: ''
+						position: absolute
+						width: 100%
+						height: 100%
+						top: 0
+						left: 0
+						z-index: -1
+						mix-blend-mode: multiply
+						background: linear-gradient(227deg,rgba(0,0,0,0) 34.24%,#262626 81.04%)
+					.text
+						color: #fff
+					.link
+						color: #FDB525
+						line-height: 22px
+						font-size: 16px
+						font-weight: 500
+						&:hover
+							filter: brightness(100)
+	.last_mega_menu
+		background-color: #F8F8F8
+		padding: 40px 0
+		.menu_complex_list
+			display: flex
+			gap: 20px 0
+			margin: 0 -12px
+			.item
+				width: 16.66%
+				padding: 0 12px
+				.image_wrap
+					position: relative
+					margin-bottom: 12px
+					overflow: hidden
+					border-radius: 8px
+					.status
+						position: absolute
+						top: 8px
+						left: 8px
+						font-weight: 500
+						padding: 4px 8px
+						line-height: 19px
+						font-size: 14px
+						color: #212121
+						border-radius: 5px
+						border: 1px solid rgba(248, 248, 248, 0.15)
+						background: linear-gradient(102deg, #FDB525 0.98%, #EFC879 108.84%)
+						&.out
+							border: 1px solid rgba(248, 248, 248, 0.15)
+							background: #292929
+							color: #FDB525
+					img
+						width: 100%
+						border-radius: 8px
+						transition: all 1s
+				&:hover
+					.image_wrap
+						img
+							transform: scale(1.1)
+					.title
+						text-decoration: underline
+				.title
+					color: #111
+					font-size: 16px
+					font-weight: 600
+					margin-bottom: 6px
+					line-height: 22px
+				.text
+					color: rgba(0, 0, 0, 0.50)
+					font-size: 14px
+					line-height: 19px
+
+
+.head_menu
+	>ul
+		display: flex
+		align-items: center
+		justify-content: space-between
+		>li
+			display: inline-block
+			position: relative
+			line-height: 22px
+			text-align: center
+			transition: all .4s
+			padding: 0 20px
+			>a
+				position: relative
+				font-size: 16px
+				line-height: 22px
+				color: #434343
+			&:hover, &.current-menu-item
+				>a
+					color: #212121
+					&:after
+						content: ''
+						position: absolute
+						bottom: 0
+						left: 0
+						width: 100%
+						height: 1px
+						background-color: #434343
+
+
+.mobile_menu
+	background-color: #fff
+	position: absolute
+	display: none
+	top: 100%
+	right: 0
+	width: 100%
+	height: auto
+	z-index: 20
+	overflow-y: auto
+	>ul
+		padding: 24px 0
+		>li
+			display: block
+			position: relative
+			width: 100%
+			a
+				color: #161616
+				display: block
+				font-size: 18px
+				font-weight: 600
+				padding: 16px 20px
+				line-height: 25px
+				position: relative
+				transition: all 0.3s
+				&.get_mega_menu
+					&:after
+						content: ''
+						width: 20px
+						height: 20px
+						right: 20px
+						top: 50%
+						margin-top: -10px
+						position: absolute
+						background-image: url(img/chevron-right.svg)
+			&:hover, &.current-menu-item
+				>a
+					color: #FDB525
+	.header_mob_btns
+		padding: 32px 20px
+		display: flex
+		gap: 16px
+		border-top: 1px solid #E5E5E5
+		border-bottom: 1px solid #E5E5E5
+		.header_mob_contact
+			width: 50%
+			color: #434343
+			height: 50px
+			font-size: 16px
+			font-weight: 600
+			line-height: 24px
+			letter-spacing: -0.16px
+			border-radius: 25px
+			padding: 13px 16px
+			text-align: center
+			border: 1px solid #E5E5E5
+			img
+				position: relative
+				top: -2px
+			&:hover
+				background-color: #FDB525
+				border-color: #FDB525
+			img
+				filter: initial
+		.btn_mob_style
+			width: 50%
+			color: #000
+			padding: 13px 16px
+			font-size: 16px
+			font-weight: 600
+			line-height: 22px
+			border-radius: 25px
+			text-align: center
+			letter-spacing: -0.16px
+			border: 1px solid #FDB525
+			background-color: #FDB525
+	.languages
+		padding: 32px 20px
+		.lang_title
+			color: #898989
+			font-size: 16px
+			font-weight: 500
+			line-height: 22px
+			margin-bottom: 10px
+		.language_mob_chooser
+			display: flex
+			margin: 0 -5px
+			gap: 10px 0
+			flex-wrap: wrap
+			li
+				width: calc(33.33% - 10px)
+				margin: 0 5px
+				a
+					display: block
+					font-size: 14px
+					color: #434343
+					line-height: 19px
+					padding: 11px 8px
+					border-radius: 8px
+					text-align: center
+					border: 1px solid #E5E5E5
+					i
+						font-size: 20px
+						vertical-align: middle
+				&.active
+					a
+						border: 1px solid rgba(8, 8, 8, 0.10)
+						background-color: #1F1F1F
+						color: #FDB525
+
+
+
+.main_head
+	background-size: cover
+	background-position: center
+	background-repeat: no-repeat
+	position: relative
+	height: 100vh
+	display: flex
+	align-items: flex-end
+	padding: 100px 0
+	&:before
+		content: ''
+		position: absolute
+		height: 100%
+		width: 100%
+		z-index: 2
+		top: 0
+		left: 0
+		background: radial-gradient(56.94% 56.94% at 50% 43.06%, rgba(10, 10, 10, 0.14) 0%, rgba(16, 16, 16, 0.70) 100%)
+	.main_head_content
+		z-index: 3
+		gap: 30px
+		position: relative
+		display: flex
+		align-items: flex-end
+		justify-content: space-between
+		.hero_text_wrap
+			position: relative
+		.small_desc
+			color: #FDB525
+			font-size: 64px
+			font-weight: 400
+			line-height: 70.4px
+			letter-spacing: -0.64px
+			font-family: Parisienne
+			margin-bottom: 15px
+		.main_head_title
+			color: #fff
+			font-size: 72px
+			line-height: 64px
+			font-weight: 700
+			margin-bottom: 50px
+			img
+				max-width: 100%
+		.main_head_title_2
+			color: #fff
+			font-size: 64px
+			line-height: 83.2px
+			font-weight: 400
+			letter-spacing: -1.92px
+			span
+				color: #FDB525
+		.hero_adv
+			display: flex
+			gap: 30px
+			align-items: flex-start
+			.item
+				min-width: 20%
+				padding-left: 16px
+				font-size: 20px
+				line-height: 26px
+				color: rgba(255, 255, 255, 0.80)
+				border-left: 1px solid rgba(255, 255, 255, 0.60)
+				span
+					color: #FDB525
+		.btn_style
+			flex-shrink: 0
+		.text
+			width: 300px
+			flex-shrink: 0
+			font-size: 16px
+			color: #D1D1D1
+			letter-spacing: -0.16px
+	.scroll_next
+		position: absolute
+		bottom: 0
+		left: 50%
+		display: flex
+		align-items: center
+		padding: 12px 30px
+		z-index: 2
+		color: #fff
+		line-height: 20px
+		border: 1px solid #ffffff
+		border-bottom: none
+		transform: translateX(-50%)
+		&:hover
+			color: #30d5c8
+		img
+			margin-right: 10px
+
+.main_head
+	&.complex_main_head
+		&:before
+			background: linear-gradient(53deg, #191919 8.94%, rgba(1, 1, 1, 0.00) 73.99%)
+		&:after
+			content: ''
+			position: absolute
+			height: 100%
+			width: 100%
+			z-index: 1
+			top: 0
+			left: 0
+			background: linear-gradient(227deg, rgba(25, 25, 25, 0.44) 8.94%, rgba(1, 1, 1, 0.00) 73.99%)
+		.complex_bener_content
+			z-index: 3
+			position: relative
+			.status_meta
+				display: flex
+				gap: 20px
+				margin-bottom: 12px
+				align-items: center
+				flex-wrap: wrap
+				.status
+					border-radius: 5px
+					padding: 7px 16px
+					font-size: 14px
+					color: #212121
+					font-weight: 600
+					line-height: 19px
+					border: 1px solid rgba(248, 248, 248, 0.15)
+					background: linear-gradient(102deg, #FDB525 0.98%, #EFC879 108.84%)
+					&.out
+						border: 1px solid rgba(248, 248, 248, 0.15)
+						background: #292929
+						color: #FDB525
+				.status_param
+					color: rgba(255, 255, 255, 0.70)
+					font-size: 14px
+					font-weight: 500
+					img
+						margin-right: 3px
+						position: relative
+						top: -2px
+			.title
+				color: #fff
+				font-size: 64px
+				font-weight: 400
+				line-height: 87px
+				letter-spacing: -1.92px
+				margin-bottom: 8px
+			.text
+				font-size: 18px
+				color: rgba(255, 255, 255, 0.80)
+				line-height: 25.2px
+				margin-bottom: 32px
+			.btn_style
+				display: inline-block
+				margin-bottom: 15px
+				margin-right: 20px
+			.btn_style_blur
+				color: #fff
+				display: inline-block
+				background: rgba(156, 156, 156, 0.10)
+				border: 1px solid rgba(255, 255, 255, 0.20)
+				backdrop-filter: blur(4.150000095367432px)
+				svg
+					margin-right: 10px
+				&:hover
+					background: rgba(156, 156, 156, 0.40)
+
+.main_head_video_bg
+	position: absolute
+	top: 0%
+	left: 0%
+	width: 100%
+	height: 100%
+	video
+		position: absolute
+		top: 50%
+		left: 50%
+		width: auto
+		width: 100%
+		height: 100%
+		object-fit: cover
+		-webkit-transform: translate(-50%,-50%)
+		-ms-transform: translate(-50%,-50%)
+		transform: translate(-50%,-50%)
+		-moz-appearance: none
+		appearance: none
+		-webkit-appearance: none
+		&::-webkit-media-controls
+			display: none!important
+		&::-moz-media-controls
+			display: none!important
+		&::media-controls
+			display: none!important
+
+
+/* Sandwich */
+
+.toggle_mnu
+	width: 40px
+	height: 40px
+	z-index: 110
+	border: none
+	right: 0px
+	margin-left: 12px
+	top: 0px
+	z-index: 100
+	padding: 0
+	cursor: pointer
+	position: relative
+	animation-delay: 1s
+	border-radius: 8px
+	background-color: transparent
+	border: 1px solid rgba(0, 0, 0, 0.10)
+	&:focus
+		outline: none
+	span
+		display: block
+
+.sandwich
+	width: 20px
+	height: 14px
+	position: absolute
+	top: 0px
+	bottom: 0
+	left: 0
+	right: 0
+	margin: auto
+	z-index: 200
+
+.sw-topper
+	position: relative
+	top: 0
+	width: 20px
+	height: 2px
+	background: #161616
+	border: none
+	-webkit-transition: -webkit-transform 0.5s,top .2s
+	transition: transform 0.5s,top .2s
+	display: block
+	border-radius: 3px
+
+.sw-bottom
+	position: relative
+	width: 20px
+	height: 2px
+	left: 0px
+	top: 4px
+	background: #161616
+	border: none
+	-webkit-transition: -webkit-transform 0.5s,top .2s
+	transition: transform 0.5s,top .2s
+	-webkit-transition-delay: 0.2s,0
+	transition-delay: 0.2s,0
+	border-radius: 3px
+
+.sw-footer
+	position: relative
+	width: 20px
+	height: 2px
+	left: 0px
+	top: 8px
+	background: #161616
+	border: none
+	-webkit-transition: all .5s
+	transition: all .5s
+	-webkit-transition-delay: .1s
+	transition-delay: .1s
+	border-radius: 3px
+
+header
+	&.transparent
+		.toggle_mnu
+			border-color: rgba(255, 255, 255, 0.10)
+		.sw-topper, .sw-bottom, .sw-footer
+			background: #fff
+
+.sandwich.active
+	.sw-topper
+		top: 7px
+		-webkit-transform: rotate(-45deg)
+		-ms-transform: rotate(-45deg)
+		transform: rotate(-45deg)
+		clip-path: polygon(100% 0%,0% 0%,0% 100%,100% 100%)
+	.sw-footer
+		top: 3px
+		left: 0
+		-webkit-transform: rotate(45deg)
+		-ms-transform: rotate(45deg)
+		transform: rotate(45deg)
+		clip-path: polygon(100% 0%,0% 0%,0% 100%,100% 100%)
+	.sw-bottom
+		opacity: 0
+		top: 0
+		-webkit-transform: rotate(180deg)
+		-ms-transform: rotate(180deg)
+		transform: rotate(180deg)
+		clip-path: polygon(100% 0%,0% 0%,0% 100%,100% 100%)
+
+#ascrail2000-hr
+	display: none!important
+
+
+/* End Sandwich */
+
+@media only screen and (min-width: 992px)
+	.toggle_mnu
+		display: none
+
+@media only screen and (max-width: 1200px)
+	// .btn_style
+	// 	padding: 12px 20px
+	.head_menu
+		>ul
+			>li
+				padding: 0 10px
+				>a
+					font-size: 14px
+	.mega_menu .first_mega_menu .first_mega_menu_content
+		gap: 20px
+	.mega_menu .first_mega_menu .first_mega_menu_content .developments_wrap .developments_items
+		gap: 10px
+	.mega_menu .last_mega_menu .menu_complex_list
+		margin: 0 -5px
+		.item
+			padding: 0 5px
+			.image_wrap
+				margin-bottom: 5px
+			.title
+				font-size: 14px
+				line-height: 20px
+				margin-bottom: 2px
+			.text
+				font-size: 12px
+				line-height: 16px
+	.main_head
+		.main_head_content
+			.main_head_title_2
+				font-size: 48px
+				line-height: 64px
+			.main_head_title
+				font-size: 60px
+				line-height: 64px
+			.small_desc
+				font-size: 48px
+				line-height: 64px
+			.hero_adv
+				.item
+					font-size: 16px
+	.main_head.complex_main_head .complex_bener_content .title
+		font-size: 56px
+		line-height: 78px
+
+
+
+@media only screen and (max-width : 991px)
+	// .btn_style
+	// 	padding: 8px 14px
+	// 	font-size: 14px
+	header
+		.header__wrap
+			.header_btns
+				margin-left: auto
+			.header_contact
+				padding: 10px 12px
+				font-size: 12px
+				height: 40px
+			.languages
+				.lang_active
+					width: 40px
+					height: 40px
+	.mega_menu
+		.first_mega_menu
+			.first_mega_menu_content
+				flex-wrap: wrap
+				.properties_wrap
+					width: 100%
+				.developments_wrap
+					width: 100%
+		.last_mega_menu
+			.menu_complex_list
+				flex-wrap: wrap
+				.item
+					width: 33.33%
+	.main_head
+		.main_head_content
+			flex-wrap: wrap
+			.text
+				width: 100%
+	.main_head.complex_main_head .complex_bener_content .title
+		font-size: 48px
+		line-height: 60px
+
+
+
+@media only screen and (max-width: 767px)
+	body
+		font-size: 16px!important
+		line-height: 22px!important
+	header
+		padding: 16px 0
+		.header__wrap
+			.logo_wrap
+				img
+					height: 40px
+	.mega_menu
+		.first_mega_menu
+			.first_mega_menu_content
+				.developments_wrap
+					.developments_items
+						flex-wrap: wrap
+						gap: 14px 0
+						margin: 0 -8px
+						.item
+							width: 50%
+							padding: 0 8px
+		.last_mega_menu
+			.menu_complex_list
+				flex-wrap: wrap
+				.item
+					width: 50%
+	.main_head
+		.main_head_content
+			.main_head_title_2
+				font-size: 36px
+				line-height: 50px
+			.main_head_title
+				font-size: 36px
+				line-height: 42px
+				margin-bottom: 30px
+			.small_desc
+				font-size: 40px
+				line-height: 40px
+			.hero_adv
+				flex-wrap: wrap
+				.item
+					width: 100%
+					font-size: 16px
+	.main_head.complex_main_head
+		padding: 50px 0
+		.complex_bener_content
+			.title
+				// font-size: 35px
+				// line-height: 46px
+			.text
+				font-size: 16px
+
+
+@media only screen and (max-width: 480px)
+	/* */
+
+@media only screen and (max-width: 420px)
+	.main_head
+		.main_head_content
+			.main_head_title_2
+				font-size: 28px
+				line-height: 32px
+			.main_head_title
+				font-size: 28px
+				line-height: 30px
+				margin-bottom: 30px
+			.small_desc
+				font-size: 35px
+				line-height: 35px
+
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 390px)
+	.mega_menu
+		.first_mega_menu
+			.first_mega_menu_content
+				.developments_wrap
+					.developments_items
+						margin: 0 -5px
+						.item
+							padding: 0 5px
+							.title
+								font-size: 14px
+							.text
+								font-size: 12px
+		.last_mega_menu
+			.menu_complex_list
+				.item
+					.title
+						font-size: 14px
+					.text
+						font-size: 12px
+	
+/* Custom, iPhone Retina */
+@media only screen and (max-width: 360px)
+	.mobile_menu .header_mob_btns
+		// flex-wrap: wrap
+		.btn_mob_style
+			width: auto
+			font-size: 14px
+		.header_mob_contact
+			width: auto
+			font-size: 14px
+
+	.loader
+		.loader_inner
+			font-size: 24px
+

@@ -1,0 +1,2670 @@
+@charset "utf-8"
+@import "bourbon"
+
+*::-webkit-input-placeholder
+	color: rgba(23, 23, 23, 0.40)
+*:-moz-placeholder
+	color: rgba(23, 23, 23, 0.40)
+*::-moz-placeholder
+	color: rgba(23, 23, 23, 0.40)
+*:-ms-input-placeholder
+	color: rgba(23, 23, 23, 0.40)
+
+body input:focus,
+body textarea:focus
+	&::-webkit-input-placeholder
+		opacity: .5
+	&:-moz-placeholder
+		opacity: .5
+	&::-moz-placeholder
+		opacity: .5
+	&:-ms-input-placeholder
+		opacity: .5
+
+
+@font-face
+	font-family: "Manrope"
+	font-style: normal
+	font-weight: 400
+	font-display: swap
+	src: url(../fonts/Manrope-Regular/Manrope-Regular.eot?#iefix) format("embedded-opentype"), url(../fonts/Manrope-Regular/Manrope-Regular.woff) format("woff"), url(../fonts/Manrope-Regular/Manrope-Regular.ttf) format("truetype")
+
+@font-face
+	font-family: "Manrope"
+	font-style: normal
+	font-weight: 500
+	font-display: swap
+	src: url(../fonts/Manrope-Medium/Manrope-Medium.eot?#iefix) format("embedded-opentype"), url(../fonts/Manrope-Medium/Manrope-Medium.woff) format("woff"), url(../fonts/Manrope-Medium/Manrope-Medium.ttf) format("truetype")
+
+@font-face
+	font-family: "Manrope"
+	font-style: normal
+	font-weight: 600
+	font-display: swap
+	src: url(../fonts/Manrope-Semibold/Manrope-Semibold.eot?#iefix) format("embedded-opentype"), url(../fonts/Manrope-Semibold/Manrope-Semibold.woff) format("woff"), url(../fonts/Manrope-Semibold/Manrope-Semibold.ttf) format("truetype")
+
+@font-face
+	font-family: "Manrope"
+	font-style: normal
+	font-weight: 700
+	font-display: swap
+	src: url(../fonts/Manrope-Bold/Manrope-Bold.eot?#iefix) format("embedded-opentype"), url(../fonts/Manrope-Bold/Manrope-Bold.woff) format("woff"), url(../fonts/Manrope-Bold/Manrope-Bold.ttf) format("truetype")
+
+
+@font-face
+	font-family: "Lexend Exa"
+	font-style: normal
+	font-weight: 400
+	font-display: swap
+	src: url(../fonts/LexendExa-Regular/LexendExa-Regular.eot?#iefix) format("embedded-opentype"), url(../fonts/LexendExa-Regular/LexendExa-Regular.woff) format("woff"), url(../fonts/LexendExa-Regular/LexendExa-Regular.ttf) format("truetype")
+
+@font-face
+	font-family: "Parisienne"
+	font-style: normal
+	font-weight: 400
+	font-display: swap
+	src: url(../fonts/Parisienne-Regular/Parisienne-Regular.eot?#iefix) format("embedded-opentype"), url(../fonts/Parisienne-Regular/Parisienne-Regular.woff) format("woff"), url(../fonts/Parisienne-Regular/Parisienne-Regular.ttf) format("truetype")
+
+
+.title_h1
+	color: #1A1A1A
+	font-size: 64px
+	font-weight: 500
+	line-height: 83.2px
+	margin-bottom: 16px
+	letter-spacing: -1.92px
+
+.title_h2
+	color: #000
+	font-size: 56px
+	font-weight: 600
+	line-height: 61.6px
+	margin-bottom: 48px
+	letter-spacing: -1.12px
+	span
+		color: #FDB525
+
+.title_h2_1
+	color: #000
+	font-size: 44px
+	font-weight: 600
+	line-height: 53px
+	margin-bottom: 24px
+	letter-spacing: -1.88px
+	span
+		color: #FDB525
+
+
+.title_h3
+	color: #2A2A2A
+	font-size: 32px
+	font-weight: 500
+	line-height: 44px
+	margin-bottom: 48px
+
+form
+	.field_item
+		position: relative
+		margin-bottom: 48px
+		.label
+			color: rgba(23, 23, 23, 0.90)
+			margin-bottom: 8px
+			font-weight: 500
+			position: relative
+			padding-left: 42px
+		input, textarea
+			color: #000
+			width: 100%
+			font-size: 18px
+			line-height: 25px
+			font-family: inherit
+			appearance: none
+			border: none
+			padding-left: 42px
+			padding-bottom: 20px
+			background-color: transparent
+			border-bottom: 1px solid #DDD
+			&.error
+				border-bottom: 1px solid #FF2F2F
+		.error_message
+			bottom: -32px
+			left: 42px
+			font-size: 16px
+			color: #FF2F2F
+			position: absolute
+		textarea
+			resize: none
+		.number
+			color: #7A7A7A
+			font-size: 14px
+			line-height: 19px
+			position: absolute
+			top: 2px
+			left: 0
+	button
+		border: none
+
+
+
+.about
+	padding: 160px 0
+	position: relative
+	z-index: 1
+	.about_bg
+		position: absolute
+		left: 0
+		bottom: 0
+		z-index: -1
+	.small_title
+		font-size: 20px
+		line-height: 24px
+		padding-bottom: 16px
+		margin-bottom: 56px
+		color: #212121
+		border-bottom: 1px solid rgba(0, 0, 0, 0.10)
+	.about_content
+		display: flex
+		gap: 30px
+		.text_wrap
+			width: 50%
+			.text
+				color: #1A1A1A
+				font-size: 40px
+				font-weight: 500
+				line-height: 52px
+		.about_advantages
+			width: 50%
+			padding-left: 80px
+			.item
+				margin-bottom: 50px
+				&:last-child
+					margin-bottom: 0
+				.title
+					color: #1A1A1A
+					font-size: 56px
+					line-height: 78.4px
+				.text
+					font-size: 20px
+					color: #4F4F4F
+					line-height: 27px
+
+.frame_section
+	display: flex
+	.text_wrap
+		width: 40%
+		height: 40vw
+		padding: 56px 40px 56px 60px
+		z-index: 1
+		background-color: #212121
+		position: relative
+		.text_wrap_content
+			width: 540px
+			max-width: 100%
+			height: 100%
+			display: flex
+			flex-direction: column
+			justify-content: space-between
+			align-items: flex-start
+		.quote_icon
+			position: absolute
+			bottom: 0
+			right: 24px
+			z-index: -1
+		.quote_text
+			color: #fff
+			font-size: 24px
+			line-height: 31.2px
+		.quthor
+			.quthor_name
+				color: #fff
+				font-size: 24px
+				margin-bottom: 6px
+				font-weight: 600
+				line-height: 33px
+			.quthor_position
+				color: #FDB525
+				font-size: 20px
+				line-height: 27px
+		.large_number
+			color: #FDB525
+			font-size: 80px
+			line-height: 96px
+			margin-bottom: 8px
+			&.white
+				color: #fff
+		.text
+			font-size: 24px
+			color: #E5E5E5
+			line-height: 33px
+		.down_text
+			color: #919191
+			font-size: 24px
+			line-height: 33px
+			&.white
+				color: #fff
+	.image_wrap
+		width: 60%
+		height: 40vw
+		position: relative
+		.navbar
+			position: absolute
+			top: 52px
+			left: 48px
+			padding: 13px 24px
+			display: inline-block
+			font-size: 18px
+			color: #fff
+			line-height: 21.6px
+			border-radius: 76px
+			border: 1px solid rgba(255, 255, 255, 0.10)
+			background: rgba(156, 156, 156, 0.10)
+			backdrop-filter: blur(4.150000095367432px)
+		img
+			width: 100%
+			height: 100%
+			object-fit: cover
+			object-position: center
+	&#frame_section_1, &#frame_section_3
+		.text_wrap
+			.text_wrap_content
+				margin-left: auto
+
+
+
+.development
+	padding: 320px 0 120px
+	position: relative
+	z-index: 1
+	.development_bg
+		position: absolute
+		bottom: 0
+		right: 0
+		z-index: -1
+	.section_content
+		width: 640px
+		max-width: 100%
+	.development_label
+		padding: 6px 10px
+		margin-bottom: 24px
+		border-radius: 15px
+		display: inline-block
+		font-size: 14px
+		font-weight: 600
+		line-height: 17px
+		color: #2A2A2A
+		text-transform: uppercase
+		border: 1px solid rgba(42, 42, 42, 0.20)
+	.text
+		font-size: 18px
+		color: rgba(24, 24, 24, 0.80)
+		line-height: 25.2px
+		margin-bottom: 120px
+	.development_title
+		font-size: 64px
+		color: #2A2A2A
+		font-weight: 500
+		line-height: 83.2px
+		letter-spacing: -1.92px
+
+
+.complex
+	height: 100vh
+	position: relative
+	overflow: hidden
+	z-index: 1
+	background-color: #212121
+	.complex_large_slider
+		width: 100%
+		height: 100%
+		.item
+			width: 100%
+			height: 100vh
+			top: 0
+			left: 0
+			z-index: 1
+			display: flex
+			align-items: flex-end
+			padding: 100px 0 220px
+			&:after
+				content: ''
+				position: absolute
+				top: 0
+				left: 0
+				width: 100%
+				height: 100%
+				background: linear-gradient(53deg, #191919 8.94%, rgba(1, 1, 1, 0.00) 73.99%)
+			.complex_bg
+				position: absolute
+				width: 100%
+				height: 100%
+				top: 0
+				left: 0
+				z-index: -1
+				transform: scale(1.2)
+				background-size: cover
+				background-position: center
+				transition: transform 0.2s ease-out
+				&:after
+					content: ''
+					position: absolute
+					top: 0
+					left: 0
+					width: 100%
+					height: 100%
+					transition: transform 0.2s ease-out
+					background: linear-gradient(53deg, #191919 8.94%, rgba(1, 1, 1, 0.00) 73.99%)
+	.section_content
+		position: relative
+		z-index: 2
+		.status_meta
+			display: flex
+			gap: 20px
+			margin-bottom: 12px
+			align-items: center
+			.status
+				border-radius: 5px
+				padding: 7px 16px
+				font-size: 14px
+				color: #212121
+				font-weight: 600
+				line-height: 19px
+				border: 1px solid rgba(248, 248, 248, 0.15)
+				background: linear-gradient(102deg, #FDB525 0.98%, #EFC879 108.84%)
+				&.out
+					border: 1px solid rgba(248, 248, 248, 0.15)
+					background: #292929
+					color: #FDB525
+			.status_param
+				color: rgba(255, 255, 255, 0.70)
+				font-size: 14px
+				font-weight: 500
+				display: flex
+				align-items: center
+				gap: 6px
+				img
+					margin-right: 3px
+					position: relative
+					top: -2px
+		.title
+			color: #fff
+			font-size: 64px
+			font-weight: 500
+			line-height: 83.2px
+			letter-spacing: -1.92px
+			margin-bottom: 8px
+		.text
+			font-size: 18px
+			color: rgba(255, 255, 255, 0.80)
+			line-height: 25.2px
+			margin-bottom: 32px
+	.complex_slider
+		// display: flex
+		// align-items: center
+		// margin: 0 -10px
+		position: absolute
+		width: 100%
+		bottom: 40px
+		.slick-list
+			overflow: visible!important
+		.slick-list, .slick-track
+			display: flex
+			align-items: center
+		.item
+			width: 220px
+			height: 124px
+			padding: 12px
+			display: flex
+			align-items: flex-end
+			flex-shrink: 0
+			cursor: pointer
+			border-radius: 8px
+			background-size: cover
+			background-position: center
+			position: relative
+			overflow: hidden
+			margin: 0 10px
+			z-index: 1
+			transition: all 0.5s
+			.status
+				position: absolute
+				top: 8px
+				left: 8px
+				font-weight: 500
+				padding: 4px 8px
+				line-height: 19px
+				font-size: 14px
+				color: #212121
+				border-radius: 5px
+				border: 1px solid rgba(248, 248, 248, 0.15)
+				background: linear-gradient(102deg, #FDB525 0.98%, #EFC879 108.84%)
+				&.out
+					border: 1px solid rgba(248, 248, 248, 0.15)
+					background: #292929
+					color: #FDB525
+			.name
+				color: #fff
+				font-size: 14px
+				line-height: 20px
+				font-weight: 500
+			&:before
+				content: ''
+				position: absolute
+				top: 0
+				left: 0
+				z-index: -2
+				width: 100%
+				height: 100%
+				background: linear-gradient(253deg, rgba(12, 12, 12, 0.00) 11.61%, #0C0C0C 99.46%)
+			&:after
+				content: ''
+				position: absolute
+				top: 0
+				left: 0
+				z-index: -1
+				width: 82px
+				height: 54px
+				background: linear-gradient(139deg, #FDBB37 -35.18%, rgba(212, 186, 136, 0.00) 60.18%)
+			&.slick-current
+				// width: 220px
+				// height: 124px
+				transform: scale(1.1)
+				border: 1px solid #FDB525
+
+					
+.cta
+	padding: 120px 0
+	background-color: #212121
+	.section_content
+		display: flex
+		gap: 50px
+		.title_wrap
+			width: 50%
+			display: flex
+			flex-direction: column
+			.title_h2
+				color: #FFF
+				margin-bottom: 16px
+			.title_h2_1
+				color: #FFF
+				margin-bottom: 16px
+			.text
+				color: rgba(255, 255, 255, 0.60)
+				font-size: 16px
+				line-height: 22px
+				width: 450px
+				max-width: 100%
+			.cta_author
+				margin-top: auto
+				img
+					border-radius: 12px
+					border: 1px solid #FDB525
+			.contacts_items
+				margin-top: auto
+				.contacts_item
+					margin-bottom: 40px
+					&:last-child
+						margin-bottom: 0
+					svg
+						margin-bottom: 24px
+					.contacts_link
+						color: #F2F2F2
+						display: block
+						font-size: 16px
+						line-height: 19.2px
+						margin-bottom: 8px
+						font-weight: 600
+						text-transform: uppercase
+					.contacts_text
+						color: rgba(242, 242, 242, 0.70)
+						font-size: 16px
+						line-height: 20.8px
+		.form_wrap
+			width: 50%
+			padding: 40px
+			border-radius: 24px
+			background-color: #262626
+			.form_title
+				color: #FDB525
+				font-family: Parisienne
+				font-size: 56px
+				line-height: 60px
+				letter-spacing: -0.56px
+				margin-bottom: 40px
+			form
+				.field_item
+					.label
+						color: rgba(255, 255, 255, 0.90)
+					input, textarea
+						color: #fff
+						font-size: 18px
+						line-height: 25px
+						font-family: inherit
+						appearance: none
+						border-color: #595959
+						background-color: transparent
+						&::-webkit-input-placeholder
+							color: rgba(255, 255, 255, 0.40)
+						&:-moz-placeholder
+							color: rgba(255, 255, 255, 0.40)
+						&::-moz-placeholder
+							color: rgba(255, 255, 255, 0.40)
+						&:-ms-input-placeholder
+							color: rgba(255, 255, 255, 0.40)
+					.number
+						color: #FDB525
+
+.objects
+	padding: 100px 0 120px
+	.categories_list
+		display: flex
+		gap: 12px
+		flex-wrap: wrap
+		.cat_item
+			font-size: 16px
+			padding: 12px 24px
+			border-radius: 22px
+			color: #2A2A2A
+			font-weight: 500
+			line-height: 19.2px
+			text-transform: uppercase
+			border: 1px solid rgba(42, 42, 42, 0.10)
+			&.active, &:hover
+				color: #FDB525
+				background-color: #2A2A2A
+				border: 1px solid rgba(42, 42, 42, 0.10)
+	.objects_items
+		.item
+			display: flex
+			align-items: center
+			gap: 40px
+			padding: 48px 0
+			border-bottom: 1px solid rgba(0, 0, 0, 0.10)
+			&:last-child
+				margin-bottom: 0
+				padding-bottom: 0
+				border: none
+			.image_wrap
+				width: 50%
+				img
+					width: 100%
+					border-radius: 9px
+			.text_wrap
+				width: 50%
+				.title
+					color: #2A2A2A
+					font-size: 32px
+					font-weight: 600
+					line-height: 44px
+					margin-bottom: 24px
+				.parameters
+					display: flex
+					flex-wrap: wrap
+					margin: 0 -15px 32px
+					gap: 24px 0
+					.param
+						width: 33.33%
+						padding: 0 15px
+						.param_name
+							color: #969696
+							font-size: 16px
+							line-height: 22px
+							margin-bottom: 10px
+						.value
+							font-size: 20px
+							color: #131313
+							font-weight: 600
+							line-height: 27px
+							display: flex
+							align-items: center
+							img
+								margin-right: 10px
+
+.home_services
+	padding: 200px 0 160px
+	.title_wrap
+		margin-bottom: 240px
+		.small_title
+			border-radius: 15px
+			padding: 6px 10px
+			margin-bottom: 24px
+			font-size: 14px
+			line-height: 17px
+			font-weight: 500
+			color: #2A2A2A
+			display: inline-block
+			text-transform: uppercase
+			border: 1px solid rgba(42, 42, 42, 0.20)
+		.title_h2
+			margin-bottom: 24px
+		.text
+			width: 750px
+			max-width: 100%
+	.home_services_items
+		.item
+			display: flex
+			margin-bottom: 175px
+			&:last-child
+				margin-bottom: 0
+			.text_wrap
+				width: 50%
+				padding-top: 32px
+				padding-right: 40px
+				display: flex
+				align-items: flex-start
+				flex-direction: column
+				height: 630px
+				.title
+					color: #2A2A2A
+					font-size: 40px
+					font-weight: 600
+					line-height: 48px
+					letter-spacing: -0.8px
+					margin-bottom: 24px
+				.services_list
+					margin-top: auto
+					li
+						display: flex
+						align-items: center
+						margin-bottom: 24px
+						img
+							margin-right: 12px
+						&:last-child
+							margin-bottom: 0
+				.text
+					color: rgba(64, 64, 64, 0.80)
+			.image_wrap
+				height: 630px
+				width: 50%
+				.image_container
+					height: 100%
+					width: 50vw
+					position: relative
+					.image
+						height: 100%
+						width: 100%
+						object-fit: cover
+						object-position: center right
+					.video_bg
+						position: absolute
+						top: 0%
+						left: 0%
+						width: 100%
+						height: 100%
+						video
+							position: absolute
+							top: 50%
+							left: 50%
+							width: auto
+							width: 100%
+							height: 100%
+							object-fit: cover
+							-webkit-transform: translate(-50%,-50%)
+							-ms-transform: translate(-50%,-50%)
+							transform: translate(-50%,-50%)
+							-moz-appearance: none
+							appearance: none
+							-webkit-appearance: none
+							&::-webkit-media-controls
+								display: none!important
+							&::-moz-media-controls
+								display: none!important
+							&::media-controls
+								display: none!important
+
+.home_resources
+	padding: 160px 0 120px
+	.title_wrap
+		z-index: 1
+		position: relative
+		margin-bottom: 32px
+		border-bottom: 1px solid #F4F4F4
+		.serfer
+			position: absolute
+			bottom: 0
+			right: -100px
+			z-index: -1
+		.small_title
+			border-radius: 15px
+			padding: 6px 10px
+			margin-bottom: 24px
+			font-size: 14px
+			line-height: 17px
+			font-weight: 500
+			color: #2A2A2A
+			display: inline-block
+			text-transform: uppercase
+			border: 1px solid rgba(42, 42, 42, 0.20)
+		.title_h2
+			margin-bottom: 16px
+		.text
+			width: 560px
+			max-width: 100%
+			margin-bottom: 100px
+		.home_resources_list_title
+			display: flex
+			align-items: center
+			justify-content: space-between
+			margin-bottom: 16px
+			.title
+				font-size: 32px
+				color: #2A2A2A
+				font-weight: 500
+				line-height: 42.24px
+				letter-spacing: -0.64px
+			.link
+				padding: 9px 24px
+				border-radius: 20px
+				border: 1px solid rgba(42, 42, 42, 0.20)
+				backdrop-filter: blur(4.150000095367432px)
+	.home_resources_content
+		display: flex
+		gap: 32px
+		.item
+			.image_wrap
+				margin-bottom: 24px
+				position: relative
+				border-radius: 9px
+				overflow: hidden				
+				.image
+					width: 100%
+				.video_play
+					position: absolute
+					top: 0
+					left: 0
+			.text_wrap
+				.meta
+					display: flex
+					gap: 10px
+					margin-bottom: 12px
+					align-items: center
+					.cat
+						color: #DEA024
+						font-size: 16px
+						line-height: 22px
+						font-weight: 500
+					.date
+						color: rgba(42, 42, 42, 0.60)
+						font-size: 16px
+						line-height: 22px
+						font-weight: 500
+				.title
+					color: #2A2A2A
+					font-size: 32px
+					font-weight: 500
+					line-height: 42px
+					margin-bottom: 9px
+					letter-spacing: -0.64px
+				.excerpt
+					font-size: 16px
+					line-height: 22px
+					color: rgba(42, 42, 42, 0.60)
+		.left_wrap
+			width: 50%
+		.right_wrap
+			width: 50%
+			.item
+				display: flex
+				gap: 20px
+				margin-bottom: 32px
+				&:last-child
+					margin-bottom: 0
+				.image_wrap
+					width: 50%
+					margin-bottom: 0px
+					.image
+						width: 100%
+						height: 100%
+						object-fit: cover
+				.text_wrap
+					width: 50%
+					.meta
+						margin-bottom: 5px
+						.cat
+							font-size: 14px
+							line-height: 19px
+							font-weight: 600
+						.date
+							font-size: 14px
+							line-height: 19px
+							font-weight: 600
+					.title
+						font-size: 24px
+						line-height: 31.68px
+						margin-bottom: 5px
+						letter-spacing: -0.48px
+
+.contacts_page
+	padding: 100px 0
+	.container
+		width: 1187px
+	.section_content
+		display: flex
+		.text_wrap
+			width: 43%
+			padding-right: 60px
+			.title
+				font-size: 16px
+				color: #1A1A1A
+				font-weight: 600
+				margin-bottom: 24px
+			.text_content
+				font-size: 16px
+				line-height: 22px
+				color: rgba(26, 26, 26, 0.50)
+				ul
+					list-style: disc
+					padding-left: 20px
+		.form_wrap
+			width: 57%
+
+.contacts_page_content
+	padding: 100px 0
+	.container
+		width: 1187px
+	.contacts_content_wrap
+		display: flex
+		gap: 30px
+		margin-bottom: 120px
+		&:last-child
+			margin-bottom: 0
+		.title_wrap
+			width: 40%
+			.title
+				font-size: 16px
+				font-weight: 500
+				color: #1A1A1A
+				line-height: 22px
+				margin-bottom: 16px
+			.text
+				font-size: 16px
+				line-height: 22px
+				color: rgba(26, 26, 26, 0.40)
+		.contacts_content_column
+			width: 60%
+			gap: 48px 0
+			display: flex
+			flex-wrap: wrap
+			.contacts_content_item
+				width: 50%
+				padding: 0 15px
+				.title
+					font-size: 14px
+					line-height: 19px
+					font-weight: 500
+					color: #EAA316
+				.text
+					font-size: 14px
+					line-height: 19px
+					font-weight: 500
+					color: #1A1A1A
+			.contacts_content_item_2
+				width: 50%
+				padding: 0 15px
+				svg
+					margin-bottom: 24px
+				.title
+					font-size: 16px
+					line-height: 22px
+					font-weight: 500
+					color: #1A1A1A
+					margin-bottom: 8px
+				.text
+					font-size: 14px
+					line-height: 19px
+					font-weight: 500
+					color: rgba(26, 26, 26, 0.70)
+
+.newsletter_message
+	padding: 24px 0
+	text-align: center
+	background-color: #3A3A3A
+	border-bottom: 1px solid rgba(0, 0, 0, 0.10)
+	.text
+		color: #F1F1F1
+		a
+			color: #FDB525
+			display: inline-block
+			margin-left: 10px
+
+.blog_page_containers
+	.blog_page
+		.container
+			width: 1187px
+
+.blog_page
+	padding: 100px 0
+	.title_wrap
+		z-index: 1
+		padding-bottom: 80px
+		position: relative
+		.serfer
+			position: absolute
+			bottom: -40px
+			right: -100px
+			z-index: -1
+		.small_title
+			border-radius: 15px
+			padding: 6px 10px
+			margin-bottom: 24px
+			font-size: 14px
+			line-height: 17px
+			font-weight: 500
+			color: #2A2A2A
+			display: inline-block
+			text-transform: uppercase
+			border: 1px solid rgba(42, 42, 42, 0.20)
+		.title_h2
+			margin-bottom: 16px
+			font-weight: 500
+		.text
+			width: 680px
+			max-width: 100%
+			color: rgba(26, 26, 26, 0.60)
+	.blog_page_list_title
+		display: flex
+		align-items: center
+		justify-content: space-between
+		padding-bottom: 16px
+		margin-bottom: 32px
+		border-bottom: 1px solid #F4F4F4
+		.title
+			font-size: 24px
+			color: #2A2A2A
+			font-weight: 500
+			line-height: 32px
+			letter-spacing: -0.48px
+	.categories_list
+		display: flex
+		gap: 12px
+		flex-wrap: wrap
+		margin-bottom: 32px
+		.cat_item
+			font-size: 16px
+			padding: 12px 24px
+			border-radius: 22px
+			color: #2A2A2A
+			font-weight: 500
+			line-height: 19.2px
+			text-transform: uppercase
+			border: 1px solid rgba(42, 42, 42, 0.10)
+			&.active, &:hover
+				background-color: #FDB525
+				border: 1px solid rgba(42, 42, 42, 0.10)
+
+.blog_items
+	display: flex
+	margin: 0 -15px 100px
+	flex-wrap: wrap
+	gap: 30px 0
+	&:last-child
+		margin-bottom: 0
+	.item
+		width: 33.33%
+		padding: 0 15px
+		.image_wrap
+			margin-bottom: 24px
+			border-radius: 9px
+			overflow: hidden
+			position: relative
+			display: block
+			.video_play
+				position: absolute
+				top: 0
+				left: 0
+			.image
+				width: 100%
+				transition: all 1s
+			&:hover
+				.image
+					transform: scale(1.1)
+		.text_wrap
+			.meta
+				display: flex
+				gap: 10px
+				margin-bottom: 9px
+				align-items: center
+				.cat
+					color: #DEA024
+					font-size: 14px
+					line-height: 19px
+					font-weight: 500
+				.date
+					color: rgba(42, 42, 42, 0.60)
+					font-size: 14px
+					line-height: 19px
+					font-weight: 500
+			.title
+				color: #2A2A2A
+				font-size: 20px
+				font-weight: 500
+				line-height: 27px
+				margin-bottom: 9px
+				display: block
+				letter-spacing: -0.48px
+				&:hover
+					color: #FDB525
+			.excerpt
+				font-size: 16px
+				line-height: 22px
+				color: rgba(42, 42, 42, 0.60)
+
+.breadcrumbs
+	font-size: 14px
+	color: #2A2A2A
+	line-height: 19px
+	font-weight: 500
+	text-transform: uppercase
+	margin-bottom: 24px
+	a
+		color: #AEAEAE
+	.kb_sep
+		color: #AEAEAE
+
+.single_post_page
+	padding: 100px 0 80px
+	.container
+		width: 1187px
+	.title_wrap
+		.title_h1
+			margin-bottom: 48px
+	.large_image
+		margin-bottom: 40px
+		.image
+			width: 100%
+	.post_meta
+		display: flex
+		align-items: flex-end
+		justify-content: space-between
+		.left_wap
+			display: flex
+			gap: 64px
+		.meta_item
+			.meta_name
+				font-size: 16px
+				line-height: 22px
+				margin-bottom: 12px
+				color: rgba(0, 0, 0, 0.60)
+			.author, .date
+				color: #101828
+				font-weight: 600
+		.right_wrap
+			.shared
+				display: flex
+				gap: 12px
+				a
+					height: 40px
+					width: 40px
+					display: flex
+					align-items: center
+					justify-content: center
+					border-radius: 8px
+					border: 1px solid #D0D5DD
+					box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05)
+					&:hover
+						background-color: #212121
+						color: #fff
+						img
+							filter: brightness(100)
+					&:active, &:focus
+						background-color: #434343
+						color: #fff
+						img
+							filter: brightness(100)
+				.copy_link
+					gap: 8px
+					padding: 0 16px
+					width: auto
+					color: #344054
+					font-size: 14px
+					line-height: 20px
+					font-weight: 500
+
+.single_post_content
+	.container
+		width: 1187px
+	.section_content
+		display: flex
+		gap: 30px
+		justify-content: space-between
+		.text_content
+			width: 700px
+		.sidebar
+			width: 350px
+			.baner_vidget
+				padding: 25px 20px
+				background-size: cover
+				background-position: center
+				border-radius: 14px
+				height: 400px
+				display: flex
+				justify-content: space-between
+				flex-direction: column
+				.title
+					font-size: 24px
+					line-height: 32px
+					font-weight: 500
+					color: #fff
+					letter-spacing: -0.48px
+
+.text_content
+	h2
+		font-size: 44px
+		color: #101828
+		font-weight: 600
+		line-height: 52.8px
+		letter-spacing: -0.44px
+		margin-bottom: 20px
+	h3
+		font-size: 40px
+		font-weight: 500
+		line-height: 48px
+		margin-bottom: 20px
+		color: #101828
+	b
+		color: #242424
+	img
+		border-radius: 8px
+		max-width: 100%
+		margin-bottom: 15px
+	.quote
+		padding-left: 20px
+		margin-bottom: 72px
+		border-left: 2px solid #FDB525
+		.text
+			font-size: 24px
+			color: #101828
+			font-weight: 500
+			line-height: 32px
+			letter-spacing: -0.48px
+			margin-bottom: 32px
+		.quote_user
+			display: flex
+			align-items: center
+			gap: 12px
+			img
+				width: 48px
+				height: 48px
+				border-radius: 50%
+				margin-bottom: 0
+			.name
+				font-size: 16px
+				color: #101828
+				font-weight: 700
+				line-height: 22px
+			.position
+				font-size: 14px
+				line-height: 19px
+				font-weight: 500
+
+.sticky-wrapper
+	.complex_bar_section
+		box-shadow: 0px 4px 40px 0px rgba(0, 0, 0, 0.10)
+
+.complex_bar_section
+	z-index: 100!important
+	background-color: #fff
+.complex_bar
+	padding: 30px 0
+	display: flex
+	width: 100%
+	max-width: 100%
+	z-index: 100!important
+	.complex_categories_list
+		display: flex
+		width: 100%
+		.cat_item
+			color: #565656
+			line-height: 22px
+			font-size: 16px
+			width: 100%
+			overflow: hidden
+			padding: 14px
+			text-align: center
+			background-color: #fff
+			border: 1px solid rgba(0, 0, 0, 0.05)
+			backdrop-filter: blur(4.150000095367432px)
+			&:first-child
+				border-radius: 25px 0 0 25px
+			&:last-child
+				border-radius: 0 25px 25px 0
+			&:hover
+				background-color: #2A2A2A
+				border-color: #2A2A2A
+				color: #FDB525
+				font-weight: 500
+	.btn_style
+		flex-shrink: 0
+		margin-left: 4px
+	.viber_link
+		width: 50px
+		height: 50px
+		display: flex
+		flex-shrink: 0
+		align-items: center
+		justify-content: center
+		border-radius: 50%
+		background-color: #FDB525
+		&:hover
+			color: #212121
+			background-color: #FFD84D
+		&:focus, &:active
+			color: #212121
+			background-color: #DEA024
+
+.complex_page_content
+	.complex_content
+		display: flex
+		padding: 32px 0
+		gap: 40px
+		.left_wrap
+			width: 60%
+		.right_wrap
+			width: 40%
+		.awards
+			display: flex
+			gap: 30px 0
+			margin: 0 -15px 80px
+			.item
+				padding: 0 15px
+				display: flex
+				align-items: center
+				gap: 16px
+				.icon
+					width: 76px
+				.title
+					color: #000
+					font-size: 15px
+					font-weight: 700
+					line-height: 20px
+					margin-bottom: 2px
+					text-transform: uppercase
+				.text
+					color: #969696
+					font-size: 14px
+					line-height: 19px
+					letter-spacing: -0.14px
+		.title_h3
+			margin-bottom: 80px
+		.small_title
+			border-radius: 15px
+			padding: 6px 10px
+			margin-bottom: 24px
+			font-size: 14px
+			line-height: 17px
+			font-weight: 500
+			color: #2A2A2A
+			display: inline-block
+			text-transform: uppercase
+			border: 1px solid rgba(42, 42, 42, 0.20)
+		.parameters_title
+			color: #2A2A2A
+			font-size: 32px
+			font-weight: 600
+			margin-bottom: 40px
+		.parameters
+			display: flex
+			flex-wrap: wrap
+			gap: 24px 0
+			margin: 0 -15px 80px
+			li
+				width: 50%
+				padding: 0 15px
+				img
+					position: relative
+					top: -2px
+					margin-right: 10px
+				.li_text
+					color: rgba(42, 42, 42, 0.55)
+					font-size: 14px
+					margin-top: 6px
+					padding-left: 35px
+	.complex_table
+		border-radius: 19px
+		margin-bottom: 32px
+		padding: 32px
+		border: 1px solid rgba(0, 0, 0, 0.10)
+		.complex_table_item
+			display: flex
+			gap: 9px
+			margin-bottom: 23px
+			padding-bottom: 22px
+			align-items: flex-start
+			border-bottom: 1px solid rgba(189, 189, 189, 0.30)
+			&:last-child
+				margin-bottom: 0
+				padding-bottom: 0
+				border: none
+			.name
+				width: 50%
+				margin-top: 10px
+				color: rgba(42, 42, 42, 0.60)
+				font-size: 14px
+				font-weight: 500
+				line-height: 16.8px
+				text-transform: uppercase
+			.value
+				width: 50%
+			.value_text
+				color: #7F7F7F
+				line-height: 22px
+				font-size: 14px
+				b
+					color: #353535
+					font-size: 24px
+					font-weight: 600
+					line-height: 31.2px
+					letter-spacing: -0.24px
+			.link
+				margin-top: 12px
+				padding: 8px 24px
+				font-size: 14px
+				color: #212121
+				line-height: 19px
+				border-radius: 20px
+				display: inline-block
+				border: 1px solid rgba(42, 42, 42, 0.20)
+				backdrop-filter: blur(4.150000095367432px)
+	.complex_vidget
+		padding: 32px
+		height: 407px
+		display: flex
+		align-items: flex-start
+		flex-direction: column
+		border-radius: 16px
+		background-color: #393939
+		.title
+			color: #fff
+			font-size: 32px
+			font-weight: 600
+			line-height: 44px
+			margin-top: auto
+			letter-spacing: -0.32px
+			margin-bottom: 20px
+
+.complex_title_wrap
+	margin-bottom: 72px
+	position: relative
+	border-bottom: 1px solid rgba(0, 0, 0, 0.10)
+	.num
+		position: absolute
+		color: #D3D3D3
+		font-size: 56px
+		font-weight: 600
+		line-height: 61.6px
+		letter-spacing: -1.12px
+		top: 50%
+		right: 0
+		margin-top: -31px
+
+.facilities
+	padding: 64px 0
+	.facilities_parameters
+		display: flex
+		margin-bottom: 40px
+		.item
+			width: 33.33%
+			.title
+				color: #000
+				font-size: 32px
+				font-weight: 500
+				line-height: 42.24px
+				letter-spacing: -0.64px
+			.text
+				font-size: 18px
+				line-height: 25px
+				color: #4F4F4F
+	.gallery_item
+		display: flex
+		gap: 32px
+		margin-bottom: 24px
+		align-items: flex-end
+		.image_wrap
+			width: 70%
+			img
+				width: 100%
+		.text_wrap
+			width: 30%
+			padding: 17px 0
+			.title
+				color: #000
+				font-size: 32px
+				font-weight: 500
+				line-height: 42.24px
+				letter-spacing: -0.64px
+				margin-bottom: 12px
+			.text
+				color: #4F4F4F
+				font-size: 16px
+				line-height: 22px
+				font-weight: 400
+	.gallery_grid
+		display: flex
+		gap: 24px
+		margin-bottom: 24px
+		.item
+			width: 50%
+			position: relative
+			img
+				width: 100%
+			.navbar
+				position: absolute
+				bottom: 24px
+				left: 24px
+				padding: 10px 24px
+				color: #fff
+				font-size: 16px
+				line-height: 24px
+				border-radius: 23px
+				background: rgba(156, 156, 156, 0.10)
+				backdrop-filter: blur(4.150000095367432px)
+				border: 1px solid rgba(255, 255, 255, 0.10)
+
+.diagramma
+	position: relative
+	margin-bottom: 24px
+	.diagramma_image
+		width: 100%
+	.points
+		.point
+			position: absolute
+			.point_title
+				border-radius: 15px
+				padding: 5px 12px
+				position: absolute
+				left: 50%
+				top: -36px
+				color: #fff
+				text-wrap: nowrap
+				font-size: 15px
+				font-weight: 500
+				line-height: 18px
+				transform: translateX(-50%)
+				background: rgba(255, 255, 255, 0.24)
+				backdrop-filter: blur(4.150000095367432px)
+				border: 1px solid rgba(255, 255, 255, 0.20)
+			.point_circle
+				width: 16px
+				height: 16px
+				border-radius: 50%
+				border: 2px solid #fff
+				background-color: #FDB525
+			.point_content
+				width: 280px
+				bottom: 22px
+				left: 50%
+				display: none
+				position: absolute
+				padding: 8px
+				background-color: #fff
+				margin-left: -140px
+				border-radius: 16px
+				box-shadow: 0px 4px 44px 0px rgba(0, 0, 0, 0.25)
+				img
+					width: 100%
+					margin-bottom: 12px
+					background-repeat: 12px
+				.point_content_title
+					color: #000
+					text-align: center
+					font-size: 16px
+					font-weight: 600
+					line-height: 22px
+					margin-bottom: 8px
+			&:nth-child(1)
+				left: 20%
+				top: 15%
+			&:nth-child(2)
+				right: 60%
+				top: 60%
+			&:nth-child(3)
+				right: 8%
+				top: 20%
+			&:hover
+				.point_content
+					display: block
+
+.units
+	.units_slider_title
+		margin-bottom: 20px
+		font-size: 16px
+		line-height: 22px
+		color: rgba(42, 42, 42, 0.50)
+		.slider_title
+			color: #2A2A2A
+			font-size: 32px
+			line-height: 42px
+			font-weight: 500
+			margin-right: 8px
+			letter-spacing: -0.64px
+	.units_slider
+		position: relative
+		margin-bottom: 100px
+		.item
+			margin: 0 12px
+			width: 520px
+			.image_wrap
+				margin-bottom: 24px
+				img
+					width: 100%
+			.title
+				color: #2A2A2A
+				font-size: 28px
+				font-weight: 500
+				margin-bottom: 24px
+				line-height: 33.6px
+				letter-spacing: -0.56px
+			.units_parameters
+				display: flex
+				gap: 88px
+				.param
+					.name
+						color: #969696
+						font-size: 14px
+						font-weight: 500
+						line-height: 19px
+						margin-bottom: 10px
+					.value
+						display: flex
+						align-items: center
+						gap: 8px
+						font-size: 20px
+						color: #131313
+						font-weight: 600
+						line-height: 27px
+		>.slick-list
+			overflow: visible!important
+		>.slick-arrow
+			width: 20px
+			height: 15px
+			position: absolute
+			z-index: 1
+			margin-top: -18px
+			top: -30px
+			cursor: pointer
+			border: none
+			font-size: 0
+			border-radius: 50%
+			backdrop-filter: blur(6px)
+			background-color: transparent
+			&.slick-disabled
+				opacity: .5
+				pointer-events: none
+			&.slick-prev
+				right: 36px
+				transform: scale(-1, 1)
+				&:before
+					content: ''
+					width: 20px
+					height: 15px
+					display: block
+					font-size: 20px
+					position: relative
+					background-position: center
+					background-repeat: no-repeat
+					background-image: url(../img/arrow_right_dark.svg)
+			&.slick-next
+				right: 0px
+				&:before
+					content: ''
+					width: 20px
+					height: 15px
+					display: block
+					font-size: 20px
+					position: relative
+					background-position: center
+					background-repeat: no-repeat
+					background-image: url(../img/arrow_right_dark.svg)
+.image_gallery
+	.side_item
+		img
+			width: 100%
+	>.slick-arrow
+		width: 36px
+		height: 36px
+		position: absolute
+		z-index: 1
+		margin-top: -18px
+		top: 50%
+		border: none
+		font-size: 0
+		display: flex
+		cursor: pointer
+		align-items: center
+		justify-content: center
+		border-radius: 50%
+		backdrop-filter: blur(6px)
+		background-color: rgba(0, 0, 0, 0.15)
+		&.slick-prev
+			left: 16px
+			transform: scale(-1, 1)
+			&:before
+				content: ''
+				width: 20px
+				height: 15px
+				display: block
+				font-size: 20px
+				position: relative
+				filter: brightness(100)
+				background-position: center
+				background-repeat: no-repeat
+				background-image: url(../img/arrow_right_dark.svg)
+		&.slick-next
+			right: 16px
+			&:before
+				content: ''
+				width: 20px
+				height: 15px
+				display: block
+				font-size: 20px
+				position: relative
+				filter: brightness(100)
+				background-position: center
+				background-repeat: no-repeat
+				background-image: url(../img/arrow_right_dark.svg)
+	.slick-dots
+		position: absolute
+		width: 100%
+		bottom: 16px
+		display: flex
+		justify-content: center
+		gap: 4px
+		button
+			width: 6px
+			height: 6px
+			opacity: .3
+			font-size: 0
+			padding: 0
+			margin: 0
+			border: none
+			cursor: pointer
+			transition: all 0.4s
+			border-radius: 3px
+			background-color: #fff
+		li
+			&.slick-active
+				button
+					width: 16px
+					opacity: 1
+
+.project_progress_content
+	display: flex
+	gap: 80px
+	padding: 0 0 144px
+	.left_wrap
+		width: 60%
+	.right_wrap
+		width: 40%
+	.project_progress_images
+		.item
+			margin-bottom: 24px
+			position: relative
+			border-radius: 7px
+			overflow: hidden
+			&:before
+				content: ''
+				width: 100%
+				height: 100%
+				position: absolute
+				top: 0
+				left: 0
+				background: linear-gradient(235deg, rgba(12, 12, 12, 0.00) 50.1%, rgba(12, 12, 12, 0.66) 85.63%)
+			&:last-child
+				margin-bottom: 0
+			img
+				width: 100%
+			.navbar
+				position: absolute
+				bottom: 12px
+				left: 12px
+				padding: 10px 24px
+				color: #fff
+				font-size: 16px
+				line-height: 24px
+				border-radius: 23px
+				background: rgba(156, 156, 156, 0.10)
+				backdrop-filter: blur(4.150000095367432px)
+				border: 1px solid rgba(255, 255, 255, 0.10)
+	.project_progress_title
+		color: #2A2A2A
+		font-size: 24px
+		font-weight: 600
+		line-height: 28.8px
+		letter-spacing: -0.48px
+		margin-bottom: 16px
+	.project_progress_text
+		font-size: 16px
+		line-height: 22px
+		margin-bottom: 32px
+		color: rgba(24, 24, 24, 0.80)
+	.roadmap_title	
+		color: #000
+		font-size: 20px
+		font-weight: 600
+		line-height: 27px
+		margin-bottom: 20px
+	.roadmap_items
+		.item
+			padding: 20px
+			padding-left: 72px
+			border-radius: 12px
+			border: 1px solid #FDB525
+			margin-bottom: 20px
+			position: relative
+			&:last-child
+				margin-bottom: 0
+			.icon
+				position: absolute
+				left: 20px
+				top: 20px
+			.title
+				color: #2A2A2A
+				font-size: 20px
+				font-weight: 600
+				line-height: 27px
+				margin-bottom: 6px
+			.text
+				font-size: 16px
+				line-height: 22px
+				color: rgba(42, 42, 42, 0.70)
+
+.location
+	padding: 144px 0
+	.large_image
+		position: relative
+		margin-bottom: 32px
+		img
+			width: 100%
+		.navbar
+				position: absolute
+				bottom: 32px
+				left: 32px
+				padding: 10px 24px
+				color: #fff
+				font-size: 16px
+				line-height: 24px
+				border-radius: 23px
+				background: rgba(156, 156, 156, 0.10)
+				backdrop-filter: blur(4.150000095367432px)
+				border: 1px solid rgba(255, 255, 255, 0.10)
+	.location_title
+		color: #2A2A2A
+		font-size: 40px
+		font-weight: 600
+		line-height: 48px
+		letter-spacing: -0.8px
+		margin-bottom: 16px
+	.location_text
+		width: 620px
+		max-width: 100%
+		font-size: 16px
+		line-height: 22px
+		margin-bottom: 48px
+		color: rgba(24, 24, 24, 0.80)
+	.location_items
+		display: flex
+		gap: 20px 0
+		flex-wrap: wrap
+		margin: 0 -10px 64px
+		.item
+			width: calc(33.33% - 20px)
+			margin: 0 10px
+			padding: 20px
+			border-radius: 16px
+			background-color: #FFF
+			border: 1px solid rgba(42, 42, 42, 0.20)
+			.icon_wrap
+				margin-bottom: 24px
+			.title
+				font-size: 24px
+				color: #212121
+				font-weight: 500
+				line-height: 31.68px
+				letter-spacing: -0.48px
+				margin-bottom: 12px
+			.text
+				color: rgba(42, 42, 42, 0.70)
+				font-size: 16px
+				line-height: 22px
+	.map
+		border-radius: 20px
+		overflow: hidden
+		iframe
+			width: 100%
+			height: 618px
+
+.working_advantages
+	padding: 0 0 100px
+	.working_advantages_items
+		margin: 0 -12px
+		gap: 24px 0
+		display: flex
+		flex-wrap: wrap
+		.item
+			margin: 0 12px
+			width: calc(33.33% - 24px)
+			border: 1px solid rgba(42, 42, 42, 0.20)
+			.image_wrap
+				img
+					width: 100%
+			.text_wrap
+				padding: 24px
+				.title
+					color: #000
+					font-size: 32px
+					font-weight: 500
+					line-height: 42.24px
+					letter-spacing: -0.64px
+					margin-bottom: 8px
+				.text
+					font-size: 18px
+					color: #4F4F4F
+					line-height: 25px
+
+.faq
+	padding: 100px 0
+	.faq_items
+		.item
+			padding: 32px 0
+			border-bottom: 1px solid rgba(0, 0, 0, 0.10)
+			.question
+				color: #000
+				font-size: 24px
+				font-weight: 500
+				line-height: 31.68px
+				letter-spacing: -0.48px
+				padding-right: 50px
+				position: relative
+				cursor: pointer
+				.togle
+					width: 40px
+					height: 40px
+					right: 0
+					top: 50%	
+					margin-top: -20px
+					position: absolute
+					&:before
+						content: ''
+						position: absolute
+						top: 50%
+						left: 50%
+						width: 20px
+						height: 2.5px
+						border-radius: 2px
+						background-color: #2A2A2A
+						transform: translate(-50%, -50%)
+					&:after
+						content: ''
+						position: absolute
+						top: 50%
+						left: 50%
+						height: 20px
+						width: 2.5px
+						border-radius: 2px
+						background-color: #2A2A2A
+						transform: translate(-50%, -50%)
+			.answer
+				margin-top: 20px
+				width: 1000px
+				max-width: 100%
+				font-size: 16px
+				line-height: 22px
+				display: none
+			&.active
+				.question
+					.togle
+						&:after
+							opacity: 0
+
+.about_page
+	padding: 60px 0
+	.title_wrap
+		display: flex
+		margin-bottom: 78px
+		align-items: flex-start
+		gap: 30px
+		.title_h1
+			width: 64%
+		.text
+			width: 36%
+	.about_gallery
+		.item
+			margin: 0 16px
+			position: relative
+			img
+				height: 573px
+				opacity: .3
+				transition: all 0.4s
+			.navbar
+				position: absolute
+				bottom: 24px
+				left: 24px
+				padding: 10px 24px
+				color: #fff
+				font-size: 16px
+				line-height: 24px
+				border-radius: 23px
+				background: rgba(156, 156, 156, 0.10)
+				backdrop-filter: blur(4.150000095367432px)
+				border: 1px solid rgba(255, 255, 255, 0.10)
+			&.slick-current
+				img
+					opacity: 1
+		.slick-list
+			overflow: visible!important
+
+.advantages
+	padding: 100px 0 0
+	display: flex
+	flex-wrap: wrap
+	gap: 100px 0
+	margin: 0 -15px
+	.item
+		min-width: 32%
+		padding: 0 15px
+		.title
+			color: #000
+			font-size: 56px
+			line-height: 61.6px
+			letter-spacing: -1.12px
+			margin-bottom: 16px
+		.text
+			font-size: 16px
+			font-weight: 500
+			line-height: 22px
+
+.history
+	padding: 80px 0
+	.history_wrap
+		position: relative
+		&:before
+			content: ''
+			width: 10px
+			height: 10px
+			top: -5px
+			left: -5px
+			position: absolute
+			transform: rotate(-45deg)
+			background-color: #FDB525
+	.history_content
+		padding-top: 14px
+		position: relative
+		width: calc(100% + (100vw - 1157px)/2)
+		overflow-x: auto
+		border-left: 1px solid #FDB525
+		border-bottom: 1px solid #FDB525
+		&::-webkit-scrollbar
+			width: 0px
+			height: 0px
+			background: transparent
+		&::-webkit-scrollbar-track
+			border-radius: 8px
+		&::-webkit-scrollbar-thumb
+			background: #FDB525
+	.history_items
+		display: flex
+		.item
+			margin: 0 14px
+			width: 520px
+			flex-shrink: 0
+			position: relative
+			&:before
+				content: ''
+				position: absolute
+				left: -15px
+				bottom: 0
+				width: 1px
+				height: 55px
+				background-color: #E9E8E6
+			&:after
+				content: ''
+				position: absolute
+				left: -20px
+				bottom: 50px
+				width: 10px
+				height: 10px
+				transform: rotate(-45deg)
+				background-color: #E9E8E6
+			.image_wrap
+				width: 100%
+				margin-bottom: 28px
+				position: relative
+				&:before
+					content: ''
+					width: 100%
+					height: 100%
+					top: 0
+					left: 0
+					position: absolute
+					background: linear-gradient(359deg, #191919 0.83%, rgba(1, 1, 1, 0.00) 72.06%)
+				img
+					width: 100%
+				.text_wrap
+					padding: 24px
+					position: absolute
+					bottom: 0
+					left: 0
+					width: 100%
+					.title
+						color: #fff
+						font-size: 32px
+						font-weight: 500
+						line-height: 42.24px
+						letter-spacing: -0.64px
+						margin-bottom: 16px
+					.text
+						font-size: 16px
+						line-height: 22px
+						font-weight: 500
+						color: rgba(255, 255, 255, 0.80)
+			.date
+				padding: 12px 24px
+				font-size: 16px
+				color: #000
+				font-weight: 500
+				line-height: 22px
+				margin-bottom: 28px
+				border-radius: 24px
+				display: inline-block
+				border: 1px solid rgba(0, 0, 0, 0.10)
+				backdrop-filter: blur(4.150000095367432px)
+
+.core_values
+	padding: 80px 0
+	.core_values_content
+		display: flex
+		gap: 70px
+		.core_values_items
+			width: 60%
+			.item
+				padding: 32px 0
+				border-bottom: 1px solid rgba(0, 0, 0, 0.10)
+				.core_values_title
+					color: #000
+					font-size: 24px
+					font-weight: 500
+					line-height: 31.68px
+					letter-spacing: -0.48px
+					padding-right: 50px
+					position: relative
+					cursor: pointer
+					.togle
+						width: 40px
+						height: 40px
+						right: 0
+						top: 50%	
+						margin-top: -20px
+						position: absolute
+						&:before
+							content: ''
+							position: absolute
+							top: 50%
+							left: 50%
+							width: 20px
+							height: 2.5px
+							border-radius: 2px
+							background-color: #2A2A2A
+							transform: translate(-50%, -50%)
+						&:after
+							content: ''
+							position: absolute
+							top: 50%
+							left: 50%
+							height: 20px
+							width: 2.5px
+							border-radius: 2px
+							background-color: #2A2A2A
+							transform: translate(-50%, -50%)
+				.core_values_text
+					margin-top: 20px
+					width: 1000px
+					max-width: 100%
+					font-size: 16px
+					line-height: 22px
+					display: none
+				&.active
+					.core_values_title
+						.togle
+							&:after
+								opacity: 0
+		.image_wrap
+			width: 40%
+			img
+				max-width: 100%
+
+.experts
+	padding: 80px 0
+	.experts_items
+		margin: 0 -16px
+		display: flex
+		flex-wrap: wrap
+		gap: 56px 0
+		.item
+			width: 33.33%
+			padding: 0 16px
+			.image_wrap
+				margin-bottom: 24px
+				img
+					width: 100%
+					border-radius: 12px
+			.name
+				color: #101828
+				font-size: 32px
+				font-weight: 500
+				line-height: 42.24px
+				letter-spacing: -0.64px
+				margin-bottom: 4px
+			.position
+				font-size: 16px
+				line-height: 22px
+				margin-bottom: 16px
+			.text
+				font-size: 16px
+				font-weight: 500
+				color: #141414
+				line-height: 22px
+				margin-bottom: 24px
+			.social_links
+				display: flex
+				gap: 16px
+				a
+					width: 32px
+					height: 32px
+					border-radius: 50%
+					display: flex
+					align-items: center
+					justify-content: center
+					color: #fff
+					font-size: 16px
+					background-color: #FDB525
+
+
+
+
+.subscribe_form
+	position: relative
+	padding: 72.5px 0
+	z-index: 1
+	&:before
+		content: ''
+		height: 50%
+		bottom: 0
+		width: 100%
+		left: 0
+		z-index: -1
+		position: absolute
+		background-color: #212121
+	.subscribe_form_wrap
+		width: 911px
+		max-width: 100%
+		margin: 0 auto
+		position: relative
+		border-radius: 26px
+		// border: 1px solid #FDB525
+		background-color: #303030
+		overflow: hidden
+		z-index: 1
+		padding: 80px
+		text-align: center
+		border: 1px solid transparent
+		background: linear-gradient(to bottom, #303030, #303030), linear-gradient(to bottom, #FDB525 , #666666)
+		background-clip: padding-box, border-box
+		background-origin: padding-box, border-box
+		.v_logo
+			position: absolute
+			left: 50%
+			height: 100%
+			top: 0
+			z-index: -1
+			transform: translateX(-50%)
+		.title
+			font-size: 36px
+			line-height: 47px
+			color: #fff
+			font-weight: 600
+			letter-spacing: -0.36px
+			margin-bottom: 20px
+		.text
+			color: rgba(255, 255, 255, 0.70)
+			margin-bottom: 40px
+			span
+				color: #fff
+		form
+			display: flex
+			align-items: center
+			justify-content: center
+			gap: 16px
+			position: relative
+			width: 560px
+			max-width: 100%
+			margin: 0 auto
+			input
+				width: 360px
+				padding: 12px 14px
+				border-radius: 8px
+				border: 1px solid #D0D5DD
+				background-color: #fff
+				font-size: 16px
+				line-height: 24px
+				box-shadow: 0px 1px 2px 0px rgba(16, 24, 40, 0.05)
+				&.error
+					border-color: #FF2F2F
+			.btn_style
+				border: none
+			.error_message
+				bottom: -32px
+				left: 42px
+				font-size: 16px
+				color: #FF2F2F
+				position: absolute
+
+.single_head
+	height: 400px
+	background-size: cover
+	background-position: center
+	position: relative
+	.navbar_label
+		position: absolute
+		bottom: 28px
+		right: 40px
+		color: #fff
+		font-size: 16px
+		line-height: 22px
+		padding: 13px 24px
+		border-radius: 25px
+		border: 1px solid rgba(255, 255, 255, 0.10)
+		background: rgba(156, 156, 156, 0.10)
+		backdrop-filter: blur(4.150000095367432px)
+
+footer
+	padding: 80px 0
+	background-color: #212121
+	.contacts_content
+		display: flex
+		gap: 25px
+		justify-content: space-between
+		padding-bottom: 64px
+		border-bottom: 1px solid rgba(255, 255, 255, 0.10)
+		.title
+			width: 30%
+			flex-shrink: 0
+			color: #FDB525
+			font-family: Parisienne
+			font-size: 32px
+			line-height: 36px
+			letter-spacing: -0.32px
+		.contacts_item
+			width: 30%
+			svg
+				margin-bottom: 24px
+			.contacts_link
+				color: #F2F2F2
+				display: block
+				font-size: 16px
+				line-height: 19.2px
+				margin-bottom: 8px
+				font-weight: 600
+				text-transform: uppercase
+			.contacts_text
+				color: rgba(242, 242, 242, 0.70)
+				font-size: 16px
+				line-height: 20.8px
+	.section_content
+		padding: 64px 0
+		display: flex
+		gap: 30px
+		justify-content: space-between
+		border-bottom: 1px solid rgba(255, 255, 255, 0.10)
+		.footer_column
+			width: 30%
+		.logo_column
+			flex-shrink: 0
+		.footer_logo
+			margin-bottom: 24px
+		.footer_text
+			color: rgba(255, 255, 255, 0.70)
+			font-size: 18px
+			line-height: 25.2px
+			width: 300px
+			max-width: 100%
+		.footer_title
+			color: #fff
+			font-weight: 600
+			margin-bottom: 24px
+		.social_link
+			font-weight: 600
+			margin-bottom: 24px
+			color: #fff
+			display: flex
+			align-items: center
+			img
+				margin-right: 8px
+			&:hover
+				color: #FDB525
+			&:focus, &:active
+				color: #DEA024
+		nav
+			ul
+				li
+					margin-bottom: 12px
+					&:last-child
+						margin-bottom: 0
+					a
+						display: block
+						color: rgba(255, 255, 255, 0.70)
+						&:hover
+							color: #FDB525
+						&:focus, &:active
+							color: #DEA024
+	.footer_down
+		padding-top: 64px
+		display: flex
+		align-items: center
+		justify-content: space-between
+		nav
+			ul
+				display: flex
+				gap: 24px
+				li
+					a
+						display: block
+						color: rgba(255, 255, 255, 0.70)
+		.copyright
+			color: rgba(255, 255, 255, 0.70)
+
+
+/* Slider */
+
+.slick-slider
+	position: relative
+	display: block
+	box-sizing: border-box
+	-webkit-user-select: none
+	-moz-user-select: none
+	-ms-user-select: none
+	user-select: none
+	-webkit-touch-callout: none
+	-khtml-user-select: none
+	-ms-touch-action: pan-y
+	touch-action: pan-y
+	-webkit-tap-highlight-color: transparent
+
+
+.slick-list
+	position: relative
+	display: block
+	overflow: hidden
+	margin: 0
+	padding: 0
+	&:focus
+		outline: none
+	&.dragging
+		cursor: pointer
+		cursor: hand
+
+.slick-slider
+	.slick-track, .slick-list
+		-webkit-transform: translate3d(0, 0, 0)
+		-moz-transform: translate3d(0, 0, 0)
+		-ms-transform: translate3d(0, 0, 0)
+		-o-transform: translate3d(0, 0, 0)
+		transform: translate3d(0, 0, 0)
+
+.slick-track
+	position: relative
+	top: 0
+	left: 0
+	display: block
+	&:before
+		display: table
+		content: ''
+	&:after
+		display: table
+		content: ''
+		clear: both
+
+.slick-loading .slick-track
+	visibility: hidden
+
+.slick-slide
+	display: none
+	float: left
+	height: 100%
+	min-height: 1px
+
+.slick-slide
+	img
+		display: block
+	&.slick-loading img
+		display: none
+	&.dragging img
+		pointer-events: none
+
+.slick-initialized .slick-slide
+	display: block
+
+.slick-loading .slick-slide
+	visibility: hidden
+
+.slick-vertical .slick-slide
+	display: block
+	height: auto
+	border: 1px solid transparent
+
+.slick-arrow.slick-hidden
+	display: none
+
+html.remodal-is-locked
+	overflow: hidden
+	touch-action: none
+
+.remodal, [data-remodal-id]
+	display: none
+
+.remodal-overlay
+	position: fixed
+	z-index: 9999
+	top: -5000px
+	right: -5000px
+	bottom: -5000px
+	left: -5000px
+	display: none
+
+.remodal-wrapper
+	position: fixed
+	z-index: 10000
+	top: 0
+	right: 0
+	bottom: 0
+	left: 0
+	display: none
+	overflow: auto
+	text-align: center
+	-webkit-overflow-scrolling: touch
+	&:after
+		display: inline-block
+		height: 100%
+		margin-left: -0.05em
+		content: ""
+
+.remodal-overlay, .remodal-wrapper
+	backface-visibility: hidden
+
+.remodal
+	position: relative
+	outline: none
+	text-size-adjust: 100%
+
+.remodal-is-initialized
+	display: inline-block
+
+.remodal-bg
+	&.remodal-is-opening, &.remodal-is-opened
+		filter: blur(3px)
+
+.remodal-overlay
+	background-color: rgba(0, 0, 0, 0.80)
+	&.remodal-is-opening, &.remodal-is-closing
+		animation-duration: 0.3s
+		animation-fill-mode: forwards
+	&.remodal-is-opening
+		animation-name: remodal-overlay-opening-keyframes
+	&.remodal-is-closing
+		animation-name: remodal-overlay-closing-keyframes
+
+.remodal-wrapper
+	padding: 10px 10px 0
+
+.remodal
+	box-sizing: border-box
+	max-width: 100%
+	transform: translate3d(0, 0, 0)
+	width: 1180px
+	padding: 0px
+	background-color: #fff
+	position: relative
+	border-radius: 14px
+	overflow: hidden
+
+.remodal
+	&.remodal-is-opening, &.remodal-is-closing
+		animation-duration: 0.3s
+		animation-fill-mode: forwards
+	&.remodal-is-opening
+		animation-name: remodal-opening-keyframes
+	&.remodal-is-closing
+		animation-name: remodal-closing-keyframes
+	vertical-align: middle
+
+.remodal-wrapper:after
+	vertical-align: middle
+
+.remodal-close
+	position: absolute
+	top: 20px
+	right: 20px
+	text-align: center
+	transition: .5s
+	font-size: 16px
+	line-height: 22px
+	-webkit-appearance: none
+	padding: 0
+	z-index: 1
+	color: #fff
+	cursor: pointer
+	border: 0
+	padding: 12px 20px
+	font-weight: 400
+	border-radius: 22px
+	border: 1px solid rgba(255, 255, 255, 0.10)
+	backdrop-filter: blur(4.150000095367432px)
+	background: rgba(156, 156, 156, 0.10)
+	.lnr-close
+		width: 13px
+		height: 13px
+		top: -1px
+		position: relative
+		margin-right: 8px
+		display: inline-block
+		&:before
+			content: ''
+			width: 1.5px
+			height: 18px
+			position: absolute
+			left: 50%
+			top: 0
+			background-color: #fff
+			transform: rotate(45deg)
+		&:after
+			content: ''
+			width: 1.5px
+			height: 18px
+			position: absolute
+			left: 50%
+			top: 0
+			background-color: #fff
+			transform: rotate(-45deg)
+	&:hover, &:focus
+		opacity: 1
+
+.modal-content
+	width: 100%
+	margin: auto
+	-webkit-background-clip: padding-box
+	background-clip: padding-box
+	outline: 0
+
+body
+	.remodal-wrapper
+		.remodal
+			.modal_content
+				text-align: left
+				position: relative
+				display: flex
+				.text_wrap
+					width: 50%
+					padding: 48px 64px
+					.form_title
+						color: #1A1A1A
+						font-weight: 600
+						font-size: 40px
+						line-height: 44px
+						letter-spacing: -0.8px
+						margin-bottom: 40px
+				form
+					.btn_style
+						border: none
+					.field_item
+						margin-bottom: 32px
+				.image_wrap
+					width: 50%
+					.form_image
+						height: 100%
+						width: 100%
+						object-fit: cover
+						object-position: center
+
+					
+
+
+
+@keyframes remodal-opening-keyframes
+	from
+		transform: scale(1.05)
+		opacity: 0
+
+	to
+		transform: none
+		opacity: 1
+		filter: blur(0)
+
+
+@keyframes remodal-closing-keyframes
+	from
+		transform: scale(1)
+		opacity: 1
+
+	to
+		transform: scale(0.95)
+		opacity: 0
+		filter: blur(0)
+
+
+@keyframes remodal-overlay-opening-keyframes
+	from
+		opacity: 0
+
+	to
+		opacity: 1
+
+
+@keyframes remodal-overlay-closing-keyframes
+	from
+		opacity: 1
+
+	to
+		opacity: 0
+
+
+
+//ALWAYS END
+@import "media"

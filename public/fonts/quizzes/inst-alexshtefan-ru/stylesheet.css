@@ -1,0 +1,15 @@
+@font-face {
+    font-family: 'Gilroy';
+    src: url('/fonts/quizzes/inst-alexshtefan-ru/Gilroy-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('/fonts/quizzes/inst-alexshtefan-ru/Gilroy-Light.woff2') format('woff2');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
